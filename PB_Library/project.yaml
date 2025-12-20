@@ -2,5 +2,9 @@ workshop:
 configEdits: 
 textEdits: 
 assetBundles: 
-libraryDLLs: 
+libraryDLLs:
+  files:
+  - enabled: true
+    relative: true
+    path: PB_Library/obj/Release/PB_Library.dll
 extraFiles: 

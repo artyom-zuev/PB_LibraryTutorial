@@ -6,7 +6,7 @@ url:
 includesConfigOverrides: false
 includesConfigEdits: false
 includesConfigTrees: false
-includesLibraries: false
+includesLibraries: true
 includesTextures: false
 includesLocalizationEdits: false
 includesLocalizations: false
@@ -15,10 +15,4 @@ gameVersion2Compatible: false
 gameVersionMin: 2.0
 gameVersionMax: 
 name: My library mod
-desc: >-
-  Enter your description here. You can use some BBCode tags here, such as [b]bold[/b], [i]italic[/i] and [u]underlined[/u] text.
-
-
-  You can also embed more links if the URL field above is not enough:
-
-  - [url=www.google.com][u]Example text[/u][/url]
+desc: My mod description.
